@@ -1,0 +1,17 @@
+{
+  "name": "sal-support-triage-sla-macros",
+  "displayName": "Support Ticket Triage, SLA Tiers, and Empathetic Response Macros (Phân loại yêu cầu hỗ trợ, phân tầng SLA và mẫu phản hồi thấu cảm)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sal-support-triage-sla-macros",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Support Ticket Triage, SLA Tiers, and Empathetic Response Macros | Phân loại yêu cầu hỗ trợ, phân tầng SLA và mẫu phản hồi thấu cảm - Thiết lập tiêu chuẩn phân cấp mức độ nghiêm trọng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sal-support-triage-sla-macros (Phân loại yêu cầu hỗ trợ, phân tầng SLA và mẫu phản hồi thấu cảm) to my current task",
+    "Validate inputs and checklist for sal-support-triage-sla-macros"
+  ]
+}
